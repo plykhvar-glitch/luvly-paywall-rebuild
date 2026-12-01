@@ -1,0 +1,20 @@
+{
+  "scope": "paywall",
+  "today": { "text": "every goal meets the same paywall: before and after, five stars, a two-line headline, three plan tiles with the middle one ticked", "source": "audit_frames" },
+  "prices": { "monthly": "$19.99", "quarterly": "$29.99", "half_year": "$49.99", "trial": "3 days", "source": "App Store listing" },
+  "asks": [],
+  "paywall": { "headline": "Julia, your skin-tightening plan for the neck is ready", "uses_answers": true },
+  "rebuild": "the goal and focus area she picks name the headline, choose the before and after and fill her first week",
+  "flows": [
+    { "channel": "Meta", "headline": "Julia, your skin-tightening plan for the neck is ready", "paywall_opens_on": "Tighten skin", "note": "Sam, 6 weeks" },
+    { "channel": "Meta", "headline": "Emma, your plan to smooth the forehead is ready", "paywall_opens_on": "Reduce wrinkles", "note": "Linda, 12 weeks" },
+    { "channel": "Meta", "headline": "Sofia, your plan to sculpt the chin and jawline is ready", "paywall_opens_on": "Slim down face", "note": "Brianna, 6 weeks" }
+  ],
+  "ideas": [
+    { "n": 1, "title": "Name her goal and focus area in the headline", "screen": "Paywall", "outcome": "CR +15–20%" },
+    { "n": 2, "title": "Open on a before and after from someone with the same goal", "screen": "Paywall", "outcome": "CR +10–15%" },
+    { "n": 3, "title": "Price every tile by the month", "screen": "Paywall", "outcome": "CR +5–15%" },
+    { "n": 4, "title": "Put the 3 free days on the tile and spell out day 3", "screen": "Paywall", "outcome": "CR +3–8%" },
+    { "n": 5, "title": "Show her first week under the plans", "screen": "Paywall", "outcome": "CR +10–15%" }
+  ]
+}
